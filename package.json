@@ -5,11 +5,11 @@
   "proxy": "http://localhost:4000",
   "main": "server.js",
   "scripts": {
-    "start": "node backend/server.js",
+    "start": "node init && node backend/server.js",
     "server": "nodemon backend/server.js",
     "client": "npm start --prefix frontend",
-    "dev": "concurrently \"npm run server\" \"npm run client\"",
-    "build": "npm install && npm install --prefix frontend && npm run build --prefix frontend"
+    "dev": "node init && concurrently \"npm run server\" \"npm run client\"",
+    "build": "node init && npm install && npm install --prefix frontend && npm run build --prefix frontend"
   },
   "author": "zakisu",
   "license": "ISC",

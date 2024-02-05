@@ -7,10 +7,8 @@
 /dist
 
 # Environment variables
-.env
 
 # IDE and editor files
-.vscode
 .idea
 *.sublime-project
 *.sublime-workspace
@@ -33,3 +31,4 @@
 
 # Windows thumbnail cache files
 /Thumbs.db
+config.bat
